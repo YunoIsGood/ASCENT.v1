@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 376b423e17c532e4cb4de5cccca8cd33, type: 3}
+  m_Name: FireOrbData
+  m_EditorClassIdentifier: 
+  orbIcon: {fileID: 21300000, guid: 6a1672bd2e282b344bf3904386cf987f, type: 3}
+  orbName: "\uBD88"
+  orbDescription: "\uB370\uBBF8\uC9C0\uAC00 \uAC15\uD558\uC9C0\uB9CC \uACF5\uACA9
+    \uC18D\uB3C4\uAC00 \uB0AE\uC2B5\uB2C8\uB2E4."
+  orbPrefab: {fileID: 4192967245376489165, guid: 291b4c8071ab6c348a6fa59b24ad7133, type: 3}
+  projectilePrefab: {fileID: 3739354175949435635, guid: 854ab97e7eea8d14d86a01c89e739615, type: 3}
+  baseDamage: 20
+  baseAttackSpeed: 1.5
+  orbitRadius: 4
+  orbColor: {r: 1, g: 1, b: 1, a: 1}

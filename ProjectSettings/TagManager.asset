@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - MapChunk
+  - Boss
+  - BossProjectile
+  - CoinEat
+  - MainCanvas
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Bullet
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BackGround
+    uniqueID: 1426707163
+    locked: 0
+  - name: Nothing
+    uniqueID: 2509701215
+    locked: 0
+  - name: Boss
+    uniqueID: 1422289743
+    locked: 0
+  - name: Ground
+    uniqueID: 3378162543
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: UI
+    uniqueID: 3909376659
+    locked: 0
+  - name: HitEffect
+    uniqueID: 1279780005
+    locked: 0
+  - name: Player
+    uniqueID: 1624367625
+    locked: 0
+  - name: Glitch
+    uniqueID: 1835876535
+    locked: 0
+  - name: MainUI
+    uniqueID: 3624215835
+    locked: 0
+  m_RenderingLayers:
+  - Default

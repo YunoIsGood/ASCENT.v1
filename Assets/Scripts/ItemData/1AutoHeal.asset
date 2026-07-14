@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62cd085d55c0b4941ae70d9b7fffe935, type: 3}
+  m_Name: 1AutoHeal
+  m_EditorClassIdentifier: 
+  itemName: "\uD68C\uBCF5\uC758 \uAD6C"
+  description: "20\uCD08\uB9C8\uB2E4 \uCCB4\uB825\uC744 10 \uD68C\uBCF5\uD569\uB2C8\uB2E4"
+  price: 250
+  itemIcon: {fileID: 21300000, guid: 8b3c614a228a6464bac65a2579e5f1d9, type: 3}
+  itemPrefab: {fileID: 5163080996413412139, guid: cfb48f2de9c05bd4a8e0d12a8dc94880, type: 3}
+  itemGrade: 0
+  weight: 100

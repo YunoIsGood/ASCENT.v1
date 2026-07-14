@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62cd085d55c0b4941ae70d9b7fffe935, type: 3}
+  m_Name: 2DoubleJump
+  m_EditorClassIdentifier: 
+  itemName: "\uD0DC\uD48D"
+  description: "\uD50C\uB808\uC774\uC5B4\uC758 \uC810\uD504 \uD69F\uC218\uB97C 1
+    \uC99D\uAC00\uC2DC\uD0B5\uB2C8\uB2E4."
+  price: 1000
+  itemIcon: {fileID: 21300000, guid: aebbd8d77aa37a94e9e8430e1718c01e, type: 3}
+  itemPrefab: {fileID: 8806371029753725480, guid: bc7ce53c71f46114aa9e8e833f661008, type: 3}
+  itemGrade: 2
+  weight: 30
